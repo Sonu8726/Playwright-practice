@@ -7,7 +7,9 @@
     "@types/node": "^26.6.11"
   },
   "scripts": {
-    "test":"npx playwright test",
-    "report":"npx playwright show-report"
+    "test": "npx playwright test --ui",
+    "server:start": "npm --prefix practice-app run dev",
+    "server:stop": "powershell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 4000,5173 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }\"",
+    "report": "npx playwright show-report"
   }
 }

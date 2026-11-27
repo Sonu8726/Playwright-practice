@@ -10,8 +10,8 @@ All questions and plans have been organized into dedicated tracker files with st
    - Covers Navigation, Selectors, Forms, Alerts, Frames, Network Mocking, API Testing, Auth States, Visual Regressions, Fixtures & CI/CD.
 2. **[🔷 50 TypeScript Coding Practice Questions (TO-DO Tracker)](./TYPESCRIPT_PRACTICE_QUESTIONS.md)**
    - Covers Primitives, Enums, Type Guards, Discriminated Unions, Generics, Utility Types, Conditional Types, `infer`, and Async Design Patterns.
-3. **[📅 5-Day & 10-Day Accelerated Study Plan](./PRACTICE_PLAN_5_TO_10_DAYS.md)**
-   - Includes **5-Day Fast-Track** (20 Playwright + 10 TS / day) and **10-Day Balanced Mastery** (10 Playwright + 5 TS / day).
+3. **[📅 5-Day, 10-Day & 15-Day Accelerated Study Plan](./PRACTICE_PLAN_5_10_15_DAYS.md)**
+   - Includes **5-Day Fast-Track**, **10-Day Balanced Mastery**, and **15-Day Deep-Dive** roadmaps.
 
 ---
 

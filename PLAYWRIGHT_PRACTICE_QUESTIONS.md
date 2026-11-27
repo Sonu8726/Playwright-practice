@@ -5,12 +5,13 @@ Track your progress by updating status: `[Open]` ⚪ | `[Doing]` 🟡 | `[Done]`
 ---
 
 ## Progress Summary
-- **Total Questions:** 100
-- **Completed:** 5 / 100 (5%)
+- **Total Questions:** 140
+- **Completed:** 11 / 140 (8%)
 
 ## ENV URL
-URL 1: the-internet.herokuapp.com (best for inputs, alerts, uploads, tables)
-URL 2: demo.playwright.dev/todomvc (best for lists, filters, key presses)
+URL 1: http://localhost:5173 (Local React + Express Practice Lab)
+URL 2: the-internet.herokuapp.com (best for inputs, alerts, uploads, tables)
+URL 3: demo.playwright.dev/todomvc (best for lists, filters, key presses)
 ---
 
 ## 1. Core Basics & Navigation (Questions 1 – 15)
@@ -20,12 +21,12 @@ URL 2: demo.playwright.dev/todomvc (best for lists, filters, key presses)
 - [x] `[Done]` **003.** Perform browser history navigation: navigate forward, backward, and reload the current page.
 - [x] `[Done]` **004.** Set a custom viewport size (e.g. 1280x720 and mobile 375x667) and take a full-page screenshot.
 - [x] `[Done]` **005.** Locate an element using `page.getByRole('button', { name: 'Submit' })` and click it.
-- [ ] `[Open]` **006.** Locate an input field using `page.getByLabel()`, type text, and assert its value with `toHaveValue()`.
-- [ ] `[Open]` **007.** Locate an element using `page.getByPlaceholder()` and enter credentials.
-- [ ] `[Open]` **008.** Locate an element using `page.getByText()` with exact matching vs partial matching.
-- [ ] `[Open]` **009.** Locate images using `page.getByAltText()` and verify they are visible and loaded.
-- [ ] `[Open]` **010.** Locate elements using `page.getByTestId()` and configure custom testIdAttribute in `playwright.config.ts`.
-- [ ] `[Open]` **011.** Chain locators using `.filter({ hasText: '...' })` to select a specific row in a table or list item.
+- [x] `[Done]` **006.** Locate an input field using `page.getByLabel()`, type text, and assert its value with `toHaveValue()`.
+- [x] `[Done]` **007.** Locate an element using `page.getByPlaceholder()` and enter credentials.
+- [x] `[Done]` **008.** Locate an element using `page.getByText()` with exact matching vs partial matching.
+- [x] `[Done]` **009.** Locate images using `page.getByAltText()` and verify they are visible and loaded.
+- [x] `[Done]` **010.** Locate elements using `page.getByTestId()` and configure custom testIdAttribute in `playwright.config.ts`.
+- [x] `[Done]` **011.** Chain locators using `.filter({ hasText: '...' })` to select a specific row in a table or list item.
 - [ ] `[Open]` **012.** Use `.filter({ has: page.getByRole(...) })` to isolate a card containing a specific icon or action button.
 - [ ] `[Open]` **013.** Differentiate `locator.fill()` (replaces value instantly) vs `locator.pressSequentially()` (simulates keystroke delays).
 - [ ] `[Open]` **014.** Clear an input field using `locator.clear()` and verify the field is empty.
@@ -150,6 +151,66 @@ URL 2: demo.playwright.dev/todomvc (best for lists, filters, key presses)
 - [ ] `[Open]` **098.** Configure retries, parallel execution workers, and trace recording (`trace: 'on-first-retry'` or `'retain-on-failure'`).
 - [ ] `[Open]` **099.** Open and inspect a recorded Playwright trace file using `npx playwright show-trace trace.zip`.
 - [ ] `[Open]` **100.** Create a GitHub Actions workflow (`.github/workflows/playwright.yml`) to run tests on push and upload HTML test reports.
+
+---
+
+## 9. Advanced Playwright Browser & Protocol Scenarios (Questions 101 – 110)
+
+- [ ] `[Open]` **101.** Locate and interact with elements inside an open Shadow DOM (`attachShadow({ mode: 'open' })`) using Playwright's shadow-piercing locators.
+- [ ] `[Open]` **102.** Intercept, mock, and assert real-time WebSocket frames using `page.routeWebSocket()`.
+- [ ] `[Open]` **103.** Mock browser time and timers using `page.clock.install()` and `page.clock.fastForward()` to test countdowns, debounced inputs, and session expiry instantly.
+- [ ] `[Open]` **104.** Simulate offline mode with `context.setOffline(true)` and verify offline fallback UI and automatic recovery when back online.
+- [ ] `[Open]` **105.** Perform automated accessibility (a11y) audits using `@axe-core/playwright`, keyboard-only `Tab` navigation, and focus-trap verification.
+- [ ] `[Open]` **106.** Interact with `<canvas>` elements (coordinate-based drawing/clicking) and `<svg>` charts/tooltips.
+- [ ] `[Open]` **107.** Scroll and assert items inside a virtualized list (10,000+ rows where only visible DOM nodes are rendered).
+- [ ] `[Open]` **108.** Emulate print media (`page.emulateMedia({ media: 'print' })`) and generate/verify PDF output using `page.pdf()`.
+- [ ] `[Open]` **109.** Grant `clipboard-read`, `clipboard-write`, and `notifications` permissions via `context.grantPermissions()` and test Web Notifications / Clipboard APIs.
+- [ ] `[Open]` **110.** Test HTTP Basic Authentication (`httpCredentials`) and self-signed HTTPS (`ignoreHTTPSErrors: true`) in `browser.newContext()`.
+
+---
+
+## 10. ISTQB CTFL v4.0.1 Test Techniques in Playwright (Questions 111 – 120)
+
+- [ ] `[Open]` **111.** **Equivalence Partitioning (EP):** Design parameterized Playwright tests covering valid and invalid partitions (in isolation to avoid defect masking) and measure Each Choice coverage.
+- [ ] `[Open]` **112.** **Boundary Value Analysis (2-value & 3-value BVA):** Test form/API numeric boundaries (`min-1`, `min`, `min+1`, `max-1`, `max`, `max+1`) to catch off-by-one defects.
+- [ ] `[Open]` **113.** **Decision Table Testing:** Automate complex business rules (e.g., discount/eligibility matrix) from a minimized decision table covering every feasible column.
+- [ ] `[Open]` **114.** **State Transition Testing (0-switch & All Transitions):** Test a multi-step workflow (e.g., Draft → Submitted → Approved → Rejected) including invalid transition attempts.
+- [ ] `[Open]` **115.** **White-Box Coverage:** Measure Statement and Branch Coverage of the React/Express SUT during Playwright E2E runs using V8/Istanbul coverage.
+- [ ] `[Open]` **116.** **Error Guessing & Fault Attacks:** Write negative Playwright tests for SQL/XSS injection strings, empty payloads, null bytes, and boundary-breaking inputs.
+- [ ] `[Open]` **117.** **ATDD & BDD (Given/When/Then):** Translate acceptance criteria into executable Playwright tests using scenario-oriented Given/When/Then structure.
+- [ ] `[Open]` **118.** **Confirmation vs Regression Testing:** Tag defect-reproduction tests (`@confirmation`) separately from `@regression` suites and verify fix + zero side effects.
+- [ ] `[Open]` **119.** **Shift-Left & Test-First:** Write failing Playwright acceptance tests from user-story acceptance criteria before implementing the UI/API feature.
+- [ ] `[Open]` **120.** **Defect Reporting & Traceability:** Auto-attach trace (`trace.zip`), screenshot, console/network logs, and requirement IDs to failed test reports.
+
+---
+
+## 11. ISTQB CTAL-TAE v2.0 & CT-TAS v1.0 Architecture & Strategy (Questions 121 – 130)
+
+- [ ] `[Open]` **121.** **Tri-Layer TAF Architecture:** Separate `Test Scripts` → `Business Logic (Flow Model)` → `Core Libraries` (no direct core calls from test scripts).
+- [ ] `[Open]` **122.** **Design Patterns (Facade, Singleton, Flow Model):** Implement a double-facade Flow Model over Page Objects for reusable multi-page user journeys.
+- [ ] `[Open]` **123.** **Contract Testing (Consumer/Provider-Driven):** Validate API request/response contracts and JSON schemas between frontend and backend services.
+- [ ] `[Open]` **124.** **Testability (Observability & Controllability):** Add `data-qa` attributes, `/api/health`, `/api/db/reset`, and correlation/trace IDs to logs for root-cause analysis.
+- [ ] `[Open]` **125.** **Data-Driven (DDT) vs Keyword-Driven (KDT):** Build a keyword-driven action runner on top of JSON/CSV test data tables.
+- [ ] `[Open]` **126.** **Shift-Left with Test Doubles vs Shift-Right:** Use mocks/stubs in PR pipelines and repurpose smoke tests for production canary/SLA monitoring.
+- [ ] `[Open]` **127.** **Test Pyramid & Distribution Optimization:** Balance unit/component, API/contract, and UI E2E tests to avoid the "Ice Cream Cone" or "Umbrella" anti-patterns.
+- [ ] `[Open]` **128.** **Flaky Test Isolation & Test Histogram:** Detect intermittent/race-condition tests, quarantine them from the main CI gate, and track pass-fail trends.
+- [ ] `[Open]` **129.** **Static Analysis & Security in TAF:** Run ESLint/TypeScript strict checks on testware and enforce zero plaintext credentials (use `.env` / CI secrets).
+- [ ] `[Open]` **130.** **CI/CD Quality Gates & ROI:** Configure `webServer` + parallel sharded workers in GitHub Actions and measure execution time vs manual effort ROI.
+
+---
+
+## 12. DSA, Dynamic Programming & Algorithmic Testing (Questions 131 – 140)
+
+- [ ] `[Open]` **131.** **BFS / DFS DOM & Route Crawler:** Implement a Breadth-First Search crawler in Playwright to visit all internal links, detect 404s, and check console errors.
+- [ ] `[Open]` **132.** **Topological Sort (Test Dependency Resolution):** Order dependent test suites/setup steps using Kahn's algorithm or DFS topological sort.
+- [ ] `[Open]` **133.** **Dynamic Programming (0/1 Knapsack Test Prioritization):** Given test execution times and risk/coverage weights, select the optimal subset of tests within a CI time budget.
+- [ ] `[Open]` **134.** **Dynamic Programming (Edit Distance / LCS):** Compare expected vs actual large text/DOM snapshots using Levenshtein distance or Longest Common Subsequence.
+- [ ] `[Open]` **135.** **Sliding Window & Two Pointers:** Validate rate-limiting APIs (e.g., max N requests per T seconds) and streaming/paginated log windows.
+- [ ] `[Open]` **136.** **Binary Search in UI/Virtualized Tables:** Locate a target record in a sorted, paginated, or virtualized table in $O(\log N)$ page jumps.
+- [ ] `[Open]` **137.** **Hashing & Deduplication:** Detect duplicate records, idempotency-key collisions, and cluster identical failure stack traces using hash maps.
+- [ ] `[Open]` **138.** **Graph Cycle Detection:** Validate that navigation menus, state machines, or workflow transitions do not contain unintended infinite redirect loops.
+- [ ] `[Open]` **139.** **Trie / Prefix Tree Validation:** Test autocomplete/searchable dropdowns against large dictionaries and verify prefix-matching performance.
+- [ ] `[Open]` **140.** **Memoization & Caching in Test Fixtures:** Cache expensive auth tokens and seeded DB snapshots across workers using memoized fixture factories.
 
 ---
 *Generated for structured Playwright automation mastery.*
