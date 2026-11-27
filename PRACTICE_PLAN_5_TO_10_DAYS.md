@@ -35,7 +35,7 @@ Choose either the **Aggressive 5-Day Track** (fast-track bootcamp style) or the 
 
 | Day | Status | Playwright Practice (10 Qs) | TypeScript Practice (5 Qs) | Focus Milestone |
 | :---: | :---: | :--- | :--- | :--- |
-| **Day 1** | `[Open]` | **Playwright Qs 001 – 010:** Page navigation, titles, URLs, viewport screenshots, and primary `getBy*` locators. | **TypeScript Qs 001 – 005:** Primitives, `any` vs `unknown` vs `never`, exhaustive checking, enums, tuples. | Locators & Type Basics |
+| **Day 1** | `[Doing]` | **Playwright Qs 001 – 010:** Page navigation, titles, URLs, viewport screenshots, and primary `getBy*` locators. *(Qs 001–005 Done 🟢)* | **TypeScript Qs 001 – 005:** Primitives, `any` vs `unknown` vs `never`, exhaustive checking, enums, tuples. | Locators & Type Basics |
 | **Day 2** | `[Open]` | **Playwright Qs 011 – 020:** Locator filters (`hasText`, `has`), fill vs pressSequentially, clicks, checkboxes, dropdowns. | **TypeScript Qs 006 – 010:** Named tuples, `type` vs `interface`, `readonly`, index signatures, `void` vs `undefined`. | Form Inputs & Interfaces |
 | **Day 3** | `[Open]` | **Playwright Qs 021 – 030:** Hover menus, drag-and-drop, sliders, file uploads (input & fileChooser), keyboard shortcuts. | **TypeScript Qs 011 – 015:** Optional/rest params, function overloading, custom type guards (`is`), discriminated unions. | Gestures & Type Narrowing |
 | **Day 4** | `[Open]` | **Playwright Qs 031 – 040:** Alerts, confirms, prompts, multiple tabs/pages, single/nested iframes, modals. | **TypeScript Qs 016 – 020:** Narrowing (`typeof`, `instanceof`, `in`), debounce/throttle types, explicit `this`, memoize. | Popups, Frames & Functions |

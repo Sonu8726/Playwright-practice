@@ -6,7 +6,7 @@ Track your progress by updating status: `[Open]` ⚪ | `[Doing]` 🟡 | `[Done]`
 
 ## Progress Summary
 - **Total Questions:** 100
-- **Completed:** 0 / 100
+- **Completed:** 5 / 100 (5%)
 
 ## ENV URL
 URL 1: the-internet.herokuapp.com (best for inputs, alerts, uploads, tables)
@@ -15,11 +15,11 @@ URL 2: demo.playwright.dev/todomvc (best for lists, filters, key presses)
 
 ## 1. Core Basics & Navigation (Questions 1 – 15)
 
-- [🟢] `[Done]` **001.** Launch a browser, navigate to a target URL, and assert the page title matches expected text.
-- [🟢] `[Done]` **002.** Navigate to a page and assert the current URL using `page.waitForURL()` and `expect(page).toHaveURL()`.
-- [🟢] `[Done]` **003.** Perform browser history navigation: navigate forward, backward, and reload the current page.
-- [🟢] `[Done]` **004.** Set a custom viewport size (e.g. 1280x720 and mobile 375x667) and take a full-page screenshot.
-- [🟢] `[Done]` **005.** Locate an element using `page.getByRole('button', { name: 'Submit' })` and click it.
+- [x] `[Done]` **001.** Launch a browser, navigate to a target URL, and assert the page title matches expected text.
+- [x] `[Done]` **002.** Navigate to a page and assert the current URL using `page.waitForURL()` and `expect(page).toHaveURL()`.
+- [x] `[Done]` **003.** Perform browser history navigation: navigate forward, backward, and reload the current page.
+- [x] `[Done]` **004.** Set a custom viewport size (e.g. 1280x720 and mobile 375x667) and take a full-page screenshot.
+- [x] `[Done]` **005.** Locate an element using `page.getByRole('button', { name: 'Submit' })` and click it.
 - [ ] `[Open]` **006.** Locate an input field using `page.getByLabel()`, type text, and assert its value with `toHaveValue()`.
 - [ ] `[Open]` **007.** Locate an element using `page.getByPlaceholder()` and enter credentials.
 - [ ] `[Open]` **008.** Locate an element using `page.getByText()` with exact matching vs partial matching.
