@@ -6,7 +6,7 @@ Track your progress by updating status: `[Open]` ⚪ | `[Doing]` 🟡 | `[Done]`
 
 ## Progress Summary
 - **Total Questions:** 140
-- **Completed:** 11 / 140 (8%)
+- **Completed:** 15 / 140 (11%)
 
 ## ENV URL
 URL 1: http://localhost:5173 (Local React + Express Practice Lab)
@@ -27,10 +27,10 @@ URL 3: demo.playwright.dev/todomvc (best for lists, filters, key presses)
 - [x] `[Done]` **009.** Locate images using `page.getByAltText()` and verify they are visible and loaded.
 - [x] `[Done]` **010.** Locate elements using `page.getByTestId()` and configure custom testIdAttribute in `playwright.config.ts`.
 - [x] `[Done]` **011.** Chain locators using `.filter({ hasText: '...' })` to select a specific row in a table or list item.
-- [ ] `[Open]` **012.** Use `.filter({ has: page.getByRole(...) })` to isolate a card containing a specific icon or action button.
-- [ ] `[Open]` **013.** Differentiate `locator.fill()` (replaces value instantly) vs `locator.pressSequentially()` (simulates keystroke delays).
-- [ ] `[Open]` **014.** Clear an input field using `locator.clear()` and verify the field is empty.
-- [ ] `[Open]` **015.** Perform a mouse double-click, right-click (context menu), and middle-click on targeted elements.
+- [x] `[Done]` **012.** Use `.filter({ has: page.getByRole(...) })` to isolate a card containing a specific icon or action button.
+- [x] `[Done]` **013.** Differentiate `locator.fill()` (replaces value instantly) vs `locator.pressSequentially()` (simulates keystroke delays).
+- [x] `[Done]` **014.** Clear an input field using `locator.clear()` and verify the field is empty.
+- [x] `[Done]` **015.** Perform a mouse double-click, right-click (context menu), and middle-click on targeted elements.
 
 ---
 
