@@ -1,2 +1,2 @@
 # Playwright-practice
-For Practive purposes
+For Practice purposes
